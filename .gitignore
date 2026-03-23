@@ -93,3 +93,9 @@ dmypy.json
 # PyCharm
 # ======================
 *.iml
+
+# ======================
+# Jsonl
+# ======================
+game_state.jsonl
+game_events.jsonl
